@@ -11,7 +11,7 @@ public class UsuarioRequest {
     @NotBlank(message = "Los apellidos son obligatorios")
     private String apellidos;
     @NotBlank(message = "El correo es obligatorio")
-    @Email(message = "El correo es obligatorio")
+    @Email(message = "El formato del correo no es válido")
     private String correo;
 
     public String getNombre(){

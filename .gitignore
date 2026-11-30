@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+### Archivos sensibles ###
+.env
+.env.*
+application-local.properties

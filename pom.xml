@@ -11,8 +11,8 @@
 	<groupId>com.luigisback</groupId>
 	<artifactId>retrogames-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>RetroGames API</name>
+	<description>API REST para la gestión de videojuegos retro y usuarios, desarrollada con Java 21 y Spring Boot.</description>
 	<url/>
 	<licenses>
 		<license/>

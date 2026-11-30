@@ -2,8 +2,6 @@ package com.luigisback.retrogames_api.Repository;
 
 
 import com.luigisback.retrogames_api.Entity.EstadoVideojuego;
-import org.springframework.data.domain.Page;
-import org.springframework.data.domain.Pageable;
 
 
 import com.luigisback.retrogames_api.Entity.Videojuego;
@@ -14,7 +12,6 @@ import java.util.List;
 
 public interface VideojuegoRepository extends JpaRepository<Videojuego,Long> {
 
-    Page<Videojuego> findAll(Pageable pageable);
     List<Videojuego> findByTituloContainingIgnoreCase(String titulo);
 
     List<Videojuego> findByPlataformaIgnoreCase(String plataforma);

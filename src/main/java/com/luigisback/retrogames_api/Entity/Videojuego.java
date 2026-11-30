@@ -1,10 +1,7 @@
 package com.luigisback.retrogames_api.Entity;
 
 
-import com.luigisback.retrogames_api.Controller.VideoJuegoController;
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 import java.math.BigDecimal;
 
@@ -12,12 +9,14 @@ import java.math.BigDecimal;
 public class Videojuego {
 
     @Id
-    @GeneratedValue
-    private long id;
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+
+    private Long id;
     private String titulo;
     private String plataforma;
-    public int year;
+    private int year;
     private BigDecimal precio;
+    @Enumerated(EnumType.STRING)
     private EstadoVideojuego estado;
 
     public long getId() {

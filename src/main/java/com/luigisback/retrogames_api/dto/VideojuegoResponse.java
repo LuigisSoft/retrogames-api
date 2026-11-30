@@ -6,18 +6,18 @@ import java.math.BigDecimal;
 
 public class VideojuegoResponse {
 
-    long id;
-    String titulo;
-    String plataforma;
-    int year;
-    BigDecimal precio;
-    EstadoVideojuego estado;
+    private Long id;
+    private String titulo;
+    private String plataforma;
+    private int year;
+    private BigDecimal precio;
+    private EstadoVideojuego estado;
 
-    public long getId() {
+    public Long getId() {
         return id;
     }
 
-    public void setId(long id) {
+    public void setId(Long id) {
         this.id = id;
     }
 
