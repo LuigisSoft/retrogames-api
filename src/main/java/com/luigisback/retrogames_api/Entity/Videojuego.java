@@ -18,6 +18,7 @@ public class Videojuego {
     private BigDecimal precio;
     @Enumerated(EnumType.STRING)
     private EstadoVideojuego estado;
+    private String imagenUrl;
 
     public long getId() {
         return id;
@@ -65,5 +66,12 @@ public class Videojuego {
 
     public void setEstado(EstadoVideojuego estado) {
         this.estado = estado;
+    }
+    public String getImagenUrl() {
+        return imagenUrl;
+    }
+
+    public void setImagenUrl(String imagenUrl) {
+        this.imagenUrl = imagenUrl;
     }
 }

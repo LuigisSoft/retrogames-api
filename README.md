@@ -85,7 +85,7 @@ La aplicación utiliza MySQL para almacenar la información.
 
 Se gestionan dos entidades principales:
 
-- **Videojuego:** almacena información como título, plataforma, año, precio y estado.
+- **Videojuego:** almacena información como título, plataforma, año, precio, estado y URL de la portada (imagenUrl).
 - **Usuario:** almacena información de los usuarios registrados.
 
 ## 📖 Documentación de la API
@@ -136,4 +136,38 @@ La aplicación utiliza las siguientes variables de entorno para conectarse a MyS
 
 No es necesario escribir las credenciales directamente en `application.properties`.
 
-**5.
+**5. Ejecutar la aplicación**
+
+Una vez configuradas las variables de entorno y comprobada la conexión con MySQL, ejecuta el siguiente comando desde la carpeta del proyecto:
+
+```bash
+./mvnw spring-boot:run
+```
+
+En Windows puedes utilizar:
+
+```bash
+.\mvnw.cmd spring-boot:run
+```
+
+**6. Acceder a Swagger**
+
+Con la aplicación en ejecución, abre el navegador y accede a:
+
+http://localhost:8080/swagger-ui/index.html
+
+Desde Swagger podrás consultar y probar los diferentes endpoints de la API.
+
+## 🧪 Pruebas
+
+Para ejecutar las pruebas automatizadas del proyecto:
+
+```bash
+.\mvnw.cmd clean test
+```
+
+## 👨‍💻 Autor
+
+Proyecto desarrollado por **LuigisSoft** como parte de mi aprendizaje en desarrollo backend con Java y Spring Boot.
+
+GitHub: https://github.com/LuigisSoft

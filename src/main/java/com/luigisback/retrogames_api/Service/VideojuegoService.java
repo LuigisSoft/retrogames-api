@@ -35,6 +35,7 @@ public class VideojuegoService {
         response.setPlataforma(videojuego.getPlataforma());
         response.setEstado(videojuego.getEstado());
         response.setYear(videojuego.getYear());
+        response.setImagenUrl(videojuego.getImagenUrl());
 
         return response;
     }
@@ -68,7 +69,7 @@ public class VideojuegoService {
         videojuego.setYear(request.getYear());
         videojuego.setEstado(request.getEstado());
         videojuego.setPrecio(request.getPrecio());
-
+        videojuego.setImagenUrl(request.getImagenUrl());
         Videojuego guardado = videojuegoRepository.save(videojuego);
 
         return convertirAResponse(guardado);
@@ -87,6 +88,8 @@ public class VideojuegoService {
         videojuego.setYear(request.getYear());
         videojuego.setEstado(request.getEstado());
         videojuego.setPrecio(request.getPrecio());
+        videojuego.setImagenUrl(request.getImagenUrl());
+
 
         Videojuego actualizado = videojuegoRepository.save(videojuego);
 

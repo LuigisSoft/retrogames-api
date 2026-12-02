@@ -12,6 +12,7 @@ public class VideojuegoResponse {
     private int year;
     private BigDecimal precio;
     private EstadoVideojuego estado;
+    private String imagenUrl;
 
     public Long getId() {
         return id;
@@ -59,6 +60,14 @@ public class VideojuegoResponse {
 
     public void setEstado(EstadoVideojuego estado) {
         this.estado = estado;
+    }
+
+    public String getImagenUrl() {
+        return imagenUrl;
+    }
+
+    public void setImagenUrl(String imagenUrl) {
+        this.imagenUrl = imagenUrl;
     }
 
 

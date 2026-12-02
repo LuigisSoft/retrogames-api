@@ -19,6 +19,7 @@ public class VideojuegoRequest {
     private  BigDecimal precio;
     @NotNull(message = "El estado es obligatorio")
     private EstadoVideojuego estado;
+    private String imagenUrl;
 
     public String getPlataforma() {
         return plataforma;
@@ -58,5 +59,12 @@ public class VideojuegoRequest {
 
     public void setEstado(EstadoVideojuego estado) {
         this.estado = estado;
+    }
+    public String getImagenUrl() {
+        return imagenUrl;
+    }
+
+    public void setImagenUrl(String imagenUrl) {
+        this.imagenUrl = imagenUrl;
     }
 }
